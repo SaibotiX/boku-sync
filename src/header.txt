@@ -1,0 +1,41 @@
+// ==UserScript==
+// @name         boku-sync (unofficial)
+// @namespace    https://github.com/SaibotiX/boku-sync
+// @version      {{VERSION}}
+// @description  Unofficial tool for users of BOKU's public systems. Saves BOKUlearn (Moodle) courses (materials, forums, quiz overviews, deadlines, one PDF per course website), BOKUonline courses (course information, LV-Unterlagen, exam dates and deadlines as _DATES.json / _DATES.ics) and Bokuwiese catalogs (Prüfungsfragen PDFs and Lernhilfen) into one local folder with one folder per course, and reports what is new.
+// @author       SaibotiX
+// @license      MIT
+// @match        https://learn.boku.ac.at/my/*
+// @match        https://learn.boku.ac.at/course/view.php*
+// @match        https://learn.boku.ac.at/course/section.php*
+// @match        https://online.boku.ac.at/*
+// @match        http://www.bokuwiese.at/*
+// @match        https://www.bokuwiese.at/*
+// @match        http://bokuwiese.at/*
+// @match        https://bokuwiese.at/*
+// @run-at       document-idle
+// @noframes
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_deleteValue
+// @grant        GM_xmlhttpRequest
+// @grant        GM_download
+// @grant        GM_registerMenuCommand
+// @grant        GM_info
+// @grant        GM_getResourceURL
+// @grant        unsafeWindow
+// @connect      *
+// @resource     DejaVuSans https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/DejaVuSans.ttf
+// @resource     DejaVuSansBold https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/DejaVuSans-Bold.ttf
+// ==/UserScript==
+
+/*
+ * boku-sync {{VERSION}}: GENERATED FILE, do not edit. Edit the modules under src/ and run `node scripts/build.js`.
+ *
+ *   src/util.js                  helpers shared by the three site cores
+ *   src/layout.js                where things go in the sync root: one folder per course, the files all sites write
+ *   src/sites/<site>/core.js     what a site offers and how it is mirrored (no browser needed; runs under Node.js)
+ *   src/sites/<site>/ui.js       page detection, settings and buttons of a site
+ *   src/browser/platform.js      storage, transport, the three places files can go (folder, receiver, downloads)
+ *   src/browser/shell.js         the floating panel and the sync run all sites share
+ */

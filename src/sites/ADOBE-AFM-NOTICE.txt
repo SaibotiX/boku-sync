@@ -1,0 +1,15 @@
+The glyph width tables PDF_WIDTHS (src/sites/bokuonline/core.js) and STD_WIDTHS
+(src/sites/moodle/core.js) were extracted from the Adobe Core 14 AFM files.
+Modification: only the advance widths of the WinAnsi codes 32..255 were taken
+and written as comma-separated lists; nothing else from the AFM files is included.
+
+Notice of the AFM files (Helvetica.afm, Helvetica-Bold.afm):
+
+Copyright (c) 1985, 1987, 1989, 1990, 1997 Adobe Systems Incorporated. All Rights Reserved.
+Helvetica is a trademark of Linotype-Hell AG and/or its subsidiaries.
+
+License (APAFML), unmodified:
+
+Copyright (c) 1985, 1987, 1989, 1990, 1991, 1992, 1993, 1997 Adobe Systems Incorporated. All Rights Reserved.
+
+This file and the 14 PostScript(R) AFM files it accompanies may be used, copied, and distributed for any purpose and without charge, with or without modification, provided that all copyright notices are retained; that the AFM files are not distributed without this file; that all modifications to this file or any of the AFM files are prominently noted in the modified file(s); and that this paragraph is not modified. Adobe Systems has no responsibility or obligation to support the use of the AFM files.
